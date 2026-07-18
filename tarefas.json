@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "titulo": "lavar a casa ",
+        "descricao": "limpar a casa ",
+        "categoria": "limpeza",
+        "prioridade": "média",
+        "status": "Pendente",
+        "data_criacao": "20/06/2026",
+        "prazo": "21/06/2026"
+    }
+]
